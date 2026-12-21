@@ -1,0 +1,16 @@
+name: Check NetdiskGo cask
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: |
+          brew tap pengstem/tap "$GITHUB_WORKSPACE"
+          brew install --cask pengstem/tap/netdiskgo
+          test -f /Applications/NetdiskGo.app/Contents/Info.plist
+          brew uninstall --cask netdiskgo
