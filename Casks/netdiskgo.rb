@@ -1,6 +1,6 @@
 cask "netdiskgo" do
-  version "0.18.0"
-  sha256 "8c40fa3306c52571033bd1d533437c7d1520bb3c8ea4c80bf20e4676dac3ed1d"
+  version "0.19.0"
+  sha256 "99a69cca44ae43787cf26d5ffe0bffdd1839fff6a73acb51ba02b241fca68faf"
 
   url "https://github.com/pengstem/NetdiskGo/releases/download/v#{version}/netdiskgo-#{version}.dmg",
       verified: "github.com/pengstem/NetdiskGo/"
