@@ -1,8 +1,8 @@
 cask "netdiskgo" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.23.0"
-  sha256 arm: "649f149e2e62384d9bd6988126bba1c9d411cb5e91a3950078aa33f2955ac99b", intel: "2fc9729c3c52a0161796b0989357dbdf4b3269d0adc03011c36a45dadd006765"
+  version "0.24.0"
+  sha256 arm: "da4c07cd91c1f42244be54a47e6407086e868967f923473f5067052eca7d084d", intel: "accc36839479725b6b722e7b727756c95e9020eef3efb330c914efc1436b1723"
 
   url "https://github.com/pengstem/NetdiskGo/releases/download/v#{version}/netdiskgo-#{version}-#{arch}.dmg",
       verified: "github.com/pengstem/NetdiskGo/"
